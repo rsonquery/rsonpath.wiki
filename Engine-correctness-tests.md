@@ -20,7 +20,7 @@ We have a number of bigger JSON files that we run correctness tests on &ndash; t
 
 For example, assume we want to run the query `$..en.value` on `./data/wikidata/wikidata_person.json`. The equivalent `jq` query is:
 
-```json
+```jq
 [..|.en?|.value?|values]|length
 ```
 
