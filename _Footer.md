@@ -1,1 +1,1 @@
-rsonpath wiki, curated by Mateusz Gienieczko (mat@gienieczko, v0ldek.com)
+rsonpath wiki, curated by Mateusz Gienieczko ([mat@gienieczko.com](mailto://mat@gienieczko.com))
