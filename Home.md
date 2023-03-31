@@ -40,3 +40,6 @@ Our crate is supposed to go "brrr". We measure performance in gigabytes where ot
 
 3. If there is a way to use hardware-specific features for major **Performance** gains, that platform should be special cased and optimized for with a non-**Portable** solution. That's the whole shtick of `rsonpath`, we use SIMD everywhere we can. But the portable version must always exist, even if it's going to be 100x slower &ndash; users of that hardware would rather have a slower implementation of JSONPath than none at all.
 
+## Research
+
+The core ideas in this crate come from [my master's thesis](https://v0ldek.com/masters).
