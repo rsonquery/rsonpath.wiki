@@ -1,4 +1,4 @@
-Testing of `rsonpath` is how we satisfy the core [I. Correctness principle](#i-correctness), but is a complicated affair due to how the engines are structured &ndash; they're basically big state machines with not many units to unit test. We currently rely on end-to-end tests of entire JSON documents and queries, but the work to improve that is ongoing, see [area: reliability](https://github.com/V0ldek/rsonpath/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3A+reliability%22).
+Testing of `rsonpath` is how we satisfy the core [I. Correctness principle](/wiki/#i-correctness), but is a complicated affair due to how the engines are structured &ndash; they're basically big state machines with not many units to unit test. We currently rely on end-to-end tests of entire JSON documents and queries, but the work to improve that is ongoing, see [area: reliability](https://github.com/V0ldek/rsonpath/issues?q=is%3Aissue+is%3Aopen+label%3A%22type%3A+reliability%22).
 
 One of the more interesting kinds of tests we have are proptests, see [TODO](TODO).
 
