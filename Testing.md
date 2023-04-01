@@ -22,5 +22,11 @@ Every part of the library that is publicly visible should have doctests. These a
 - **DO** use `just t` or `just test-doc` to verify all doc tests pass.
 - **DO** hide irrelevant imports from the tests by prefixing them with `#`.
 
-## Component tests
+## Integration Tests
 
+When testing more complicated scenarios between a handful of units, we use Rust's integration testing help (even if a better name for a particular test case would be component or end-to-end tests). An example is testing the structural classification, which by necessity also requires quote classification to behave correctly. These tests are located externally to the crate's source, in the `/crates/rsonpath-lib/tests` directory, and use the lib's public API just like an external consumer would.
+
+Currently we have two suites, the [`engine_correctness_test`](https://github.com/V0ldek/rsonpath/wiki/Engine-correctness-tests) and `classifier_correctness_tests`. The first is our E2E suite with a dedicated wiki page; the latter tests some known complicated inputs for classification and also has proptests to fuzz the classifier.
+
+- **DO** add appropriate tests to the `engine_correctness_test` suite when changing the engine's behaviour, fixing a bug, or adding a new feature; see the page linked above for details.
+- **DO NOT** use integration tests for small localized tests, use unit tests instead.
