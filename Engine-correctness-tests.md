@@ -1,4 +1,4 @@
-All changes to the engine must be reflected in engine corretness tests, located in `rsonpath/tests/engine_correctness_test.rs`. These are end-to-end tests that input a query and a file and test the results. This doc explains:
+All changes to the engine must be reflected in engine corretness tests, located in `crates/rsonpath-lib/tests/engine_correctness_test.rs`. These are end-to-end tests that input a query and a file and test the results. This doc explains:
 
 - how to create small tests for specific features;
 - how to add tests for larger JSONs and generate expected results.
