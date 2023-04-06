@@ -6,7 +6,7 @@ These documents are meant mostly for the project's developers. They describe the
 
 We're building the fastest JSONPath engine in the world. That's the mission statement.
 
-The project consists of two main crates -- `rsonpath` and `rsonpath-lib`. The first is a binary with the CLI interface, the other is the core library. Both are the "main" product, but have slightly differing user experiences in mind.
+The project consists of two main crates &ndash; `rsonpath` and `rsonpath-lib`. The first is a binary with the CLI interface, the other is the core library. Both are the "main" product, but have slightly differing user experiences in mind.
 
 **The CLI** is meant to be used as a [`jq`](https://stedolan.github.io/jq/)-like tool for processing JSONs as part of a shell script or a developer's workflow.
 
