@@ -8,3 +8,4 @@ If anything, the last point should be the one driving engineering decisions. Rem
 
 ## Overview
 
+![rsonpath simplified architecture](https://github.com/V0ldek/rsonpath/blob/main/img/rsonpath-simplified-architecture.svg)
