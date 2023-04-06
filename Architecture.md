@@ -9,3 +9,10 @@ If anything, the last point should be the one driving engineering decisions. Rem
 ## Overview
 
 ![rsonpath simplified architecture](https://github.com/V0ldek/rsonpath/blob/main/img/rsonpath-simplified-architecture.svg)
+
+The **query** string is **parsed** and **compiled** into a DFA. The input is read from a file or stdin. The **quote classifier** handles strings and escapes in the JSON. The **engine** executes the DFA on the input by consuming the **structural classifier** and examining the stream of **structural characters**. It calls provided **result** implementations when a query match occurs. For performance it interacts with the classifier pipeline by switching between the structural and **depth** classifiers, and toggling some of the structural characters from classification.
+
+- The [`query`](https://docs.rs/rsonpath-lib/latest/rsonpath_lib/query) module defines the [`JsonPathQuery`](https://docs.rs/rsonpath-lib/latest/rsonpath_lib/query/struct.JsonPathQuery.html) structure. It has two submodules, the parser and the compiler.
+  - The `parser` submodule implements the parser that turns a query string into the above structure.
+  - The [`automaton`](https://docs.rs/rsonpath-lib/latest/rsonpath_lib/query/automaton/index.html) submodule defines the [`Automaton`](https://docs.rs/rsonpath-lib/latest/rsonpath_lib/query/automaton/struct.Automaton.html), the final form of a query, and the compiler that turns it first into an NFA, and then "minimizes" to a DFA. Most of this compilation is internal, not public.
+- The [`classification`](https://docs.rs/rsonpath-lib/latest/rsonpath_lib/classification/index.html) module defines the classifier pipeline.
