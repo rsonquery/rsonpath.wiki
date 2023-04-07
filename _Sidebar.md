@@ -1,5 +1,6 @@
 ## [Home](https://github.com/V0ldek/rsonpath/wiki)
 - ### [Development environment](https://github.com/V0ldek/rsonpath/wiki/Development-environment)
+- ### [Architecture](https://github.com/V0ldek/rsonpath/wiki/Architecture)
 - ### [Testing](https://github.com/V0ldek/rsonpath/wiki/Testing)
   - #### [Engine correctness tests](https://github.com/V0ldek/rsonpath/wiki/Engine-correctness-tests)
   - #### [Proptests](https://github.com/V0ldek/rsonpath/wiki/Proptests)
