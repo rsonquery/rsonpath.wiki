@@ -34,7 +34,7 @@ and `just doctest` runs doctests.
 
 Note that `just test` runs the tests for all possible feature sets, so it _will_ fail if your platform does not support the `simd` feature.
 
-For more details on different test suites and testing methodology we apply check out [TODO](TODO).
+For more details on different test suites and testing methodology we apply check out [Testing](https://github.com/V0ldek/rsonpath/wiki/Testing).
 
 ### Linting
 
